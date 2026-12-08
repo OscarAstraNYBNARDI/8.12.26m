@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Размещение статических сайтов</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <h1>Где разместить статический сайт</h1>
+    <p>Учебный проект: сравнение GitHub Pages, Netlify, Vercel и SFTP.</p>
+  </header>
+
+  <main>
+    <section aria-labelledby="chooser-title">
+      <h2 id="chooser-title">Подбор способа</h2>
+      <form id="chooser" onsubmit="return false">
+        <label><input type="checkbox" id="needPreview"> Нужен preview для веток и pull request</label>
+        <label><input type="checkbox" id="needFramework"> Проект на фреймворке (Next.js, React и т. п.)</label>
+        <label><input type="checkbox" id="ownServer"> Есть собственный сервер с доступом по SSH</label>
+      </form>
+      <p id="result" class="result" role="status"></p>
+    </section>
+
+    <section aria-labelledby="table-title">
+      <h2 id="table-title">Сравнение</h2>
+      <div class="scroll">
+        <table id="compare">
+          <thead>
+            <tr>
+              <th>Критерий</th>
+              <th data-id="pages">GitHub Pages</th>
+              <th data-id="netlify">Netlify</th>
+              <th data-id="vercel">Vercel</th>
+              <th data-id="sftp">SFTP</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th>Подключение Git</th><td>Да</td><td>Да</td><td>Да</td><td>Нет</td></tr>
+            <tr><th>Автосборка</th><td>Да</td><td>Да</td><td>Да</td><td>Нет</td></tr>
+            <tr><th>Preview</th><td>Нет</td><td>Да</td><td>Да</td><td>Нет</td></tr>
+            <tr><th>HTTPS</th><td>Бесплатно</td><td>Автоматически</td><td>Автоматически</td><td>Зависит от хостинга</td></tr>
+            <tr><th>Ручная загрузка</th><td>Не нужна</td><td>Не нужна</td><td>Не нужна</td><td>Нужна</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Страница загружена: <span id="loaded">—</span></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
