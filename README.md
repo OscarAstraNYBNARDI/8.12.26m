@@ -7,7 +7,7 @@
 
 ## Что делал
 1. Создал репозиторий и загрузил файлы `index.html`, `style.css`, `script.js`.
-2. Settings → Pages → выбрал способ публикации: [ветка main / GitHub Actions].
+2. Settings → Pages → выбрал способ публикации: GitHub Actions.
 3. Дождался деплоя (вкладка Actions).
 4. Открыл сайт и проверил страницу, стили и скрипт.
 
